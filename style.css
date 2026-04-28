@@ -1,0 +1,73 @@
+/* Configurações Gerais */
+body {
+    background-color: #1a1a1a; /* Fundo escuro externo */
+    font-family: 'Georgia', serif; /* Fonte com serifa para combinar com a imagem */
+    display: flex;
+    justify-content: center;
+    padding: 50px;
+}
+
+/* Container Principal Arredondado */
+.main-card {
+    background-color: #d9d9d9; /* Cor cinza clara do fundo */
+    width: 900px;
+    border-radius: 150px; /* Bordas bem arredondadas como na imagem */
+    padding: 60px;
+    text-align: center;
+    box-shadow: 10px 10px 30px rgba(0,0,0,0.5);
+}
+
+/* Título Principal */
+h1 {
+    color: #a64d79; /* Cor vinho/rosé do título */
+    font-size: 42px;
+    margin-bottom: 40px;
+}
+
+/* Layout de Duas Colunas */
+.vitrine {
+    display: flex;
+    justify-content: space-around;
+    gap: 20px;
+}
+
+.coluna {
+    width: 45%;
+}
+
+h2 {
+    font-size: 24px;
+    color: #333;
+    margin-bottom: 20px;
+}
+
+/* Estilização dos Cards de Carros */
+.carro-item {
+    margin-bottom: 40px;
+}
+
+.carro-item img {
+    width: 100%;
+    border-radius: 10px;
+    object-fit: cover;
+    box-shadow: 5px 5px 15px rgba(0,0,0,0.2);
+}
+
+/* Textos e Preços */
+.info-carro {
+    margin-top: 10px;
+    font-size: 18px;
+    color: #000;
+}
+
+.preco {
+    color: #e06666; /* Cor avermelhada do preço */
+    font-weight: bold;
+    display: block;
+    margin-top: 5px;
+}
+
+/* Ajuste específico para imagens com bordas diferentes (como a Marajó e RAM) */
+.bordas-fortes {
+    border-radius: 30px !important;
+}
